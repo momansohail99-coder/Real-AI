@@ -1,13 +1,60 @@
 
 
-Tasking is a modern AI-powered workspace designed to streamline how users interact with intelligent tools, data, and conversations in one unified platform. It combines real-time chat, AI-driven tools, document management, and analytics, enhanced by a vector database to enable semantic search and context-aware responses through Retrieval-Augmented Generation (RAG).
 
-Built with Django and React, Tasking provides a scalable and production-ready foundation for developing advanced AI applications that require structured data, intelligent retrieval, and seamless user experience.
 
-Run locally:
+Tasking — AI Workspace (Django + React)
+Overview
 
-Start the backend: 
-cd backend && python -m venv .venv && .venv\Scripts\activate && pip install -r requirements.txt && python manage.py migrate && python manage.py runserver
+Tasking is a full-stack AI workspace designed to manage conversations, documents, and AI-powered workflows in a single platform. It combines a Django REST API backend with a React-based frontend to deliver a scalable and modern application.
 
-start the frontend:
-cd frontend && npm install && npm run dev
+The system uses PostgreSQL as the primary database and integrates a vector database (pgvector or external providers) to enable semantic search and Retrieval-Augmented Generation (RAG). This allows the application to understand and retrieve relevant user data for more accurate AI responses.
+
+How to Run the Application
+1. Clone the Repository
+git clone <your-repo-url>
+cd Tasking
+2. Backend Setup (Django)
+cd backend
+python -m venv .venv
+
+Activate virtual environment:
+
+Windows:
+.\.venv\Scripts\Activate.ps1
+macOS/Linux:
+source .venv/bin/activate
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Create environment file:
+
+copy .env.example .env
+
+Update required variables in .env:
+
+PostgreSQL database credentials
+AI API key and model
+Vector database configuration (pgvector or external)
+
+Run migrations and start server:
+
+python manage.py migrate
+python manage.py runserver
+
+Backend runs on:
+
+http://127.0.0.1:8000
+3. Frontend Setup (React)
+cd frontend
+npm install
+npm run dev
+
+Frontend runs on:
+
+http://localhost:5173
+Notes
+Ensure PostgreSQL is running before starting the backend
+Configure vector database for semantic search features
+Do not commit .env or sensitive credentials
