@@ -1,8 +1,9 @@
-Tasking — AI Workspace (Django + React)
+Tasking — AI Workspace (Django + React + VectorDB + PostgreSQL)
 
 A production-ready, full-stack AI workspace that combines chat, intelligent tools, document management, and analytics into a unified platform. Built with Django REST Framework and React, Tasking is designed for modern AI applications using vector search and Retrieval-Augmented Generation (RAG).
 
 The system uses PostgreSQL as the primary database and integrates a vector database (via pgvector or external providers) to enable semantic search, embeddings, and intelligent data retrieval.
+
 
 🚀 Features
 Authentication & Authorization
@@ -25,6 +26,9 @@ User Settings
 Customizable workspace preferences (theme, notifications, defaults).
 Modern UI/UX
 Responsive dashboard with light/dark mode support.
+
+
+
 🏗️ Architecture Overview
 
 Tasking follows a hybrid data architecture:
@@ -54,6 +58,8 @@ Qdrant
 Pinecone
 Weaviate
 Milvus
+
+
 🧱 Tech Stack
 Backend
 Python 3.12+
@@ -71,18 +77,27 @@ AI Layer
 OpenAI-compatible APIs
 Embedding models for vector search
 RAG (Retrieval-Augmented Generation)
+
+
+
 📁 Repository Structure
 Path	Description
 backend/	Django project (APIs, models, business logic)
 frontend/	React SPA (dashboard UI)
+
+
 ⚙️ Environment Configuration
 
 Create a .env file inside backend/:
+
+
 
 # Django
 DJANGO_SECRET_KEY=your_secret_key
 DJANGO_DEBUG=True
 DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
+
+
 
 # Database (PostgreSQL)
 DB_ENGINE=django.db.backends.postgresql
@@ -92,19 +107,24 @@ DB_PASSWORD=your_password
 DB_HOST=localhost
 DB_PORT=5432
 
+
+
 # Vector Database (choose one approach)
 # For pgvector → same PostgreSQL instance
 # For external providers:
 VECTOR_DB_URL=
 VECTOR_DB_API_KEY=
 
+
 # AI Provider
 AI_API_KEY=your_api_key
 AI_BASE_URL=https://api.openai.com/v1
 AI_MODEL=gpt-4.1-mini
 
+
 # CORS
 CORS_ALLOWED_ORIGINS=http://localhost:5173
+
 🛠️ Local Development Setup
 1. Clone Repository
 git clone <your-repo-url>
@@ -143,6 +163,8 @@ npm run dev
 Frontend runs at:
 
 http://localhost:5173
+
+
 🔗 API Structure
 
 Base URL: /api/
@@ -155,6 +177,8 @@ Endpoint	Description
 /api/templates/	Prompt templates
 /api/settings/	User preferences
 /api/analytics/	Analytics dashboard
+
+
 🔍 Vector Search & RAG Workflow
 User uploads or creates content
 Content is split into chunks
