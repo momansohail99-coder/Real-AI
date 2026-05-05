@@ -1,0 +1,104 @@
+.templates-page {
+  padding: 16px;
+}
+
+.templates-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 16px;
+  min-height: calc(100vh - 140px);
+}
+
+.templates-list,
+.templates-editor {
+  border: 1px solid var(--color-nova-border);
+  background: var(--color-nova-surface);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.templates-heading {
+  margin: 0 0 10px;
+  color: var(--color-nova-text);
+}
+
+.templates-create-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.templates-input,
+.templates-title-input,
+.templates-textarea {
+  width: 100%;
+  border: 1px solid var(--color-nova-border);
+  border-radius: 10px;
+  background: var(--color-nova-panel);
+  color: var(--color-nova-text);
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.templates-textarea {
+  min-height: 250px;
+  resize: vertical;
+}
+
+.templates-items {
+  display: grid;
+  gap: 6px;
+}
+
+.templates-item {
+  text-align: left;
+  border: 1px solid var(--color-nova-border);
+  border-radius: 8px;
+  background: var(--color-nova-panel);
+  color: var(--color-nova-text);
+  padding: 8px 10px;
+}
+
+.templates-item.active {
+  border-color: var(--color-nova-accent);
+}
+
+.templates-favorite {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-nova-text);
+  margin-top: 10px;
+}
+
+.templates-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.templates-btn {
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-nova-accent);
+  color: #fff;
+  padding: 8px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.templates-btn-danger {
+  background: #be123c;
+}
+
+.templates-empty,
+.templates-error {
+  color: var(--color-nova-subtle);
+}
+
+@media (max-width: 960px) {
+  .templates-layout {
+    grid-template-columns: 1fr;
+  }
+}

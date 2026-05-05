@@ -1,0 +1,5 @@
+ERROR_UNAUTHORIZED = 'unauthorized'
+ERROR_INVALID_JSON = 'invalid_json'
+ERROR_TITLE_REQUIRED = 'title_required'
+ERROR_CONTENT_REQUIRED = 'content_required'
+ERROR_TEMPLATE_NOT_FOUND = 'template_not_found'

@@ -1,0 +1,95 @@
+.documents-page {
+  padding: 16px;
+}
+
+.documents-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 16px;
+  min-height: calc(100vh - 140px);
+}
+
+.documents-list,
+.documents-editor {
+  border: 1px solid var(--color-nova-border);
+  background: var(--color-nova-surface);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.documents-heading {
+  margin: 0 0 10px;
+  color: var(--color-nova-text);
+}
+
+.documents-create-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.documents-input,
+.documents-title-input,
+.documents-textarea {
+  width: 100%;
+  border: 1px solid var(--color-nova-border);
+  border-radius: 10px;
+  background: var(--color-nova-panel);
+  color: var(--color-nova-text);
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.documents-textarea {
+  min-height: 320px;
+  resize: vertical;
+}
+
+.documents-items {
+  display: grid;
+  gap: 6px;
+}
+
+.documents-item {
+  text-align: left;
+  border: 1px solid var(--color-nova-border);
+  border-radius: 8px;
+  background: var(--color-nova-panel);
+  color: var(--color-nova-text);
+  padding: 8px 10px;
+}
+
+.documents-item.active {
+  border-color: var(--color-nova-accent);
+}
+
+.documents-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.documents-btn {
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-nova-accent);
+  color: #fff;
+  padding: 8px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.documents-btn-danger {
+  background: #be123c;
+}
+
+.documents-empty,
+.documents-error {
+  color: var(--color-nova-subtle);
+}
+
+@media (max-width: 900px) {
+  .documents-layout {
+    grid-template-columns: 1fr;
+  }
+}
