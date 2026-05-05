@@ -1,4 +1,6 @@
+
 Tasking — AI Workspace (Django + React + VectorDB + PostgreSQL)
+
 
 A production-ready, full-stack AI workspace that combines chat, intelligent tools, document management, and analytics into a unified platform. Built with Django REST Framework and React, Tasking is designed for modern AI applications using vector search and Retrieval-Augmented Generation (RAG).
 
